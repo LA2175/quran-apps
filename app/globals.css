@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F7F4EF;
+  --bg-card: #FDFCFA;
+  --bg-elevated: #FFFFFF;
+  --text-primary: #1C1917;
+  --text-secondary: #78716C;
+  --text-muted: #A8A29E;
+  --accent: #2D6A4F;
+  --accent-hover: #245A42;
+  --accent-light: #D1FAE5;
+  --gold: #92712A;
+  --gold-light: #FEF3C7;
+  --border: #E7E2DA;
+  --border-strong: #D6CFC4;
+  --danger: #B91C1C;
+  --danger-light: #FEE2E2;
+  --warning: #D97706;
+  --warning-light: #FEF3C7;
+  --success: #15803D;
+  --success-light: #DCFCE7;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  min-height: 100dvh;
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Arabic Quran text */
+.arabic-text {
+  font-family: 'Amiri', 'Scheherazade New', 'Traditional Arabic', serif;
+  direction: rtl;
+  text-align: right;
+  line-height: 2.4;
+  word-spacing: 0.1em;
+}
+
+/* Buttons reset */
+button { cursor: pointer; }
+
+/* Focus */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 2px; }
+
+/* Bottom safe area padding */
+.safe-bottom { padding-bottom: max(80px, calc(80px + env(safe-area-inset-bottom))); }
+.nav-height { height: calc(60px + env(safe-area-inset-bottom)); }
+
+/* accent-light - soft green tint for tadabbur sections */
+:root {
+  --accent-light: #F0FDF4;
+}
